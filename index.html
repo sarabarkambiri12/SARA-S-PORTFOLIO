@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0920">
+  <meta name="description" content="Portfolio de Sara Barkambiri — diplômée DUT Génie Informatique, développement web, applications et graphic design.">
+  <title>Sara Barkambiri | Portfolio</title>
+  <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <!-- ÉCRAN DE CHARGEMENT -->
+  <div class="loader" id="loader">
+    <div class="ld-top"><span>Portfolio — Sara Barkambiri</span><button type="button" id="ld-skip">Passer →</button></div>
+    <p class="ld-word" id="ld-word" aria-hidden="true">Design</p>
+    <div class="ld-foot" aria-hidden="true"><span>Chargement</span><b id="ld-num">000</b></div>
+    <div class="ld-line"><i id="ld-bar"></i></div>
+  </div>
+
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span>&lt;/</span> Sara<span class="violet">&gt;</span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a class="active" href="#home">&lt;Home&gt;</a>
+      <a href="#about">&lt;AboutMe&gt;</a>
+      <a href="#education">&lt;Education&gt;</a>
+      <a href="#experience">&lt;Experience&gt;</a>
+      <a href="#skills">&lt;Skills&gt;</a>
+      <a href="#projects">&lt;Projects&gt;</a>
+      <a href="#design">&lt;Design&gt;</a>
+      <a href="#contact">&lt;Contact&gt;</a>
+    </nav>
+    <button class="lamp" id="lamp" type="button" aria-pressed="false" aria-label="Allumer la lumière" title="Allumer la lumière">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="bulb" d="M8.6 15.2A6 6 0 1 1 15.4 15.2c-.7.5-1 1.2-1 2v.3H9.6v-.3c0-.8-.3-1.5-1-2Z"/><path d="M9.8 20.5h4.4"/><g class="rays"><path d="M12 1v1.6M3.6 4.2l1.2 1.1M20.4 4.2l-1.2 1.1M1.6 11.5h1.7M20.7 11.5h1.7"/></g></svg>
+    </button>
+    <a class="cv-link" href="#contact">✉ Contact</a>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="band hero" id="home">
+      <canvas class="glyphs" id="glyphs" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="code-intro">Namaste(); <span>I'm</span></p>
+          <h1 id="nom" aria-label="Sara Barkambiri."><span class="mot" aria-hidden="true">Sara</span> <span class="mot couleur" aria-hidden="true">Barkambiri.</span></h1>
+          <h2><span id="typed"></span><i class="cursor"></i></h2>
+          <p class="hero-description">Diplômée d'un DUT en Génie Informatique, je conçois et développe des applications web modernes, utiles et intuitives. À la recherche d'un premier emploi pour mettre mes compétences en pratique.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">⌘ Voir mes projets <span>→</span></a>
+            <a class="btn secondary" href="#contact">✉ Me contacter</a>
+          </div>
+          <div class="socials">
+            <a href="mailto:sarabarkambiri@gmail.com" aria-label="Email">✉</a><a href="tel:+212619976683" aria-label="Téléphone">☎</a>
+          </div>
+        </div>
+        <div class="avatar-wrap">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="avatar-glow"></div>
+          <img src="assets/avatar.jpg" alt="Avatar de Sara Barkambiri" class="avatar">
+          <span class="float-chip chip-code">&lt;/&gt;</span><span class="float-chip chip-star">✦</span><span class="float-chip chip-db">▤</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDE DÉFILANTE -->
+    <div class="strip" aria-hidden="true"><div class="track"><div><span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>JavaScript</span><i>✦</i><span>PHP</span><i>✦</i><span>Python</span><i>✦</i><span>Java</span><i>✦</i><span>MySQL</span><i>✦</i><span>Linux</span><i>✦</i><span>Canva</span><i>✦</i><span>VS Code</span><i>✦</i></div><div><span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>JavaScript</span><i>✦</i><span>PHP</span><i>✦</i><span>Python</span><i>✦</i><span>Java</span><i>✦</i><span>MySQL</span><i>✦</i><span>Linux</span><i>✦</i><span>Canva</span><i>✦</i><span>VS Code</span><i>✦</i></div></div></div>
+
+    <!-- ABOUT -->
+    <section class="band" id="about">
+      <div class="wrap">
+        <div class="section-heading reveal"><h3><span>&lt;/</span> AboutMe <span class="violet">&gt;</span></h3><i></i></div>
+        <div class="about-grid">
+          <div class="about-main reveal">
+          <p class="about-text">Diplômée d'un DUT en Génie Informatique, sérieuse, organisée et immédiatement opérationnelle. Je possède de solides compétences en développement web, programmation et systèmes informatiques. Dotée d'un bon sens de la communication et d'un esprit d'équipe, je suis prête à m'impliquer dans un environnement professionnel et à contribuer efficacement aux projets de l'entreprise.</p>
+          <div class="info-list">
+            <div class="info-card"><b class="info-icon">⌂</b><span>DUT Génie Informatique — EST, Université Hassan II</span></div>
+            <div class="info-card"><b class="info-icon">⌖</b><span>Marrakech, Maroc</span></div>
+            <div class="info-card"><b class="info-icon">✉</b><span>À la recherche d'un premier emploi</span></div>
+          </div>
+          </div>
+          <div class="badge-zone" id="badge-zone">
+            <div class="badge" id="badge">
+              <div class="strap" aria-hidden="true"></div><div class="clip" aria-hidden="true"></div>
+              <button class="badge-card" id="badge-card" type="button" aria-label="Retourner le badge de Sara Barkambiri">
+                <span class="face front"><img src="assets/avatar.jpg" alt="" draggable="false"><span class="b-name">Sara Barkambiri</span><span class="b-role">Web Developer &amp; Graphic Designer</span></span>
+                <span class="face back"><span class="b-logo">&lt;/&gt;</span><span class="b-name">Sara</span><span class="b-role">Marrakech, Maroc</span></span>
+              </button>
+            </div>
+            <p class="badge-hint" aria-hidden="true">Attrape-le, ou clique pour le retourner</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="band alt" id="education">
+      <div class="wrap">
+        <div class="section-heading reveal"><h3><span>&lt;/</span> Education <span class="violet">&gt;</span></h3><i></i></div>
+        <div class="stack">
+          <article class="t-card"><span class="t-date">2026 – 2027<br><small>En cours</small></span><div><h4>Développement des Médias Numériques</h4><p class="t-place">École Supérieure de Technologie — Oujda</p></div></article>
+          <article class="t-card"><span class="t-date">2023 – 2025</span><div><h4>DUT en Génie Informatique</h4><p class="t-place">École Supérieure de Technologie — Université Hassan II</p></div></article>
+          <article class="t-card"><span class="t-date">2019 – 2022</span><div><h4>Baccalauréat en Sciences Physiques</h4><p class="t-place">Lycée Azzouzi — Option Français</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="band" id="experience">
+      <div class="wrap">
+        <div class="section-heading reveal"><h3><span>&lt;/</span> Experience <span class="violet">&gt;</span></h3><i></i></div>
+        <div class="stack">
+          <article class="t-card"><span class="t-date">Avril – Juin 2025<br><small>2 mois</small></span><div><h4>Développement de scripts &amp; participation à des projets</h4><p class="t-place">Agence du Bassin Hydraulique de l'Oum Er-Rbia — Beni Mellal, Maroc</p></div></article>
+          <article class="t-card"><span class="t-date">Stage à distance<br><small>5 semaines</small></span><div><h4>Stage en Web Design &amp; Development</h4><p class="t-place">TSS (Trusted Security Solutions) — Riyad, Arabie Saoudite</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="band alt" id="skills">
+      <div class="wrap">
+        <div class="section-heading reveal"><h3><span>&lt;/</span> Skills <span class="violet">&gt;</span></h3><i></i></div>
+        <div class="skills reveal">
+          <div class="skill"><div class="skill-logo html">5</div><span>HTML5</span></div>
+          <div class="skill"><div class="skill-logo css">3</div><span>CSS3</span></div>
+          <div class="skill"><div class="skill-logo js">JS</div><span>JavaScript</span></div>
+          <div class="skill"><div class="skill-logo php">php</div><span>PHP</span></div>
+          <div class="skill"><div class="skill-logo python">Py</div><span>Python</span></div>
+          <div class="skill"><div class="skill-logo java">Java</div><span>Java</span></div>
+          <div class="skill"><div class="skill-logo mysql">⌘</div><span>MySQL</span></div>
+          <div class="skill"><div class="skill-logo linux">$_</div><span>Linux / Ubuntu</span></div>
+          <div class="skill"><div class="skill-logo canva">Ca</div><span>Canva</span></div>
+        </div>
+        <div class="chips reveal">
+          <span>Microsoft Office (Word, Excel, PowerPoint)</span><span>Visual Studio Code</span><span>Terminal</span><span>Notions en réseaux informatiques</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="band" id="projects">
+      <div class="wrap">
+        <div class="section-heading reveal"><h3><span>&lt;/</span> Projects <span class="violet">&gt;</span></h3><i></i></div>
+        <div class="projects">
+          <article class="project-card reveal">
+            <button class="thumb" type="button" data-full="assets/projet-conges.jpg" aria-label="Agrandir : Capture du projet Gestion des Congés"><img src="assets/projet-conges.jpg" alt="Capture du projet Gestion des Congés" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+            <div class="card-body">
+            <div class="project-top"><span class="project-icon">▦</span><span class="project-number">01</span></div>
+            <h4>Gestion des Congés</h4>
+            <p>Application web pour gérer les demandes de congés, les employés, les validations et le suivi.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>Web</span></div>
+          </div>
+          </article>
+          <article class="project-card reveal">
+            <button class="thumb" type="button" data-full="assets/projet-archivage.jpg" aria-label="Agrandir : Capture du projet Archivage des PFE"><img src="assets/projet-archivage.jpg" alt="Capture du projet Archivage des PFE" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+            <div class="card-body">
+            <div class="project-top"><span class="project-icon">▰</span><span class="project-number">02</span></div>
+            <h4>Mon PFE : Gestion et archivage</h4>
+            <p>Mon PFE : gestion et archivage des projets de fin d'études — dépôt, consultation et recherche des mémoires.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span></div>
+          </div>
+          </article>
+          <article class="project-card reveal">
+            <button class="thumb" type="button" data-full="assets/projet-caisse.jpg" aria-label="Agrandir : Capture du projet Caisse Centre de Beauté"><img src="assets/projet-caisse.jpg" alt="Capture du projet Caisse Centre de Beauté" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+            <div class="card-body">
+            <div class="project-top"><span class="project-icon">▣</span><span class="project-number">03</span></div>
+            <h4>Caisse – Centre de Beauté</h4>
+            <p>Système de caisse pour gérer les prestations, les clients et les paiements d'un centre de beauté.</p>
+            <div class="tags"><span>Application</span><span>MySQL</span><span>Web</span></div>
+          </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="thumb thumb-code" aria-hidden="true"><code>&lt;/&gt;</code><small>sara-portfolio.html</small></div>
+            <div class="card-body">
+            <div class="project-top"><span class="project-icon">⌘</span><span class="project-number">04</span></div>
+            <h4>Portfolio Personnel</h4>
+            <p>Site portfolio responsive pour présenter mon profil, mes compétences et mes réalisations.</p>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRAPHIC DESIGN -->
+    <section class="band alt design" id="design">
+      <div class="wrap">
+        <div class="section-heading long reveal"><h3><span>&lt;/</span> Graphic Design &amp; Visual Communication <span class="violet">&gt;</span></h3><i></i></div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="rain" aria-hidden="true"></canvas>
+        <button class="float f1" type="button" data-full="assets/labella/offre-speciale.jpg" data-group="labella" data-title="Offre spéciale" aria-label="Agrandir : Offre spéciale"><img src="assets/labella/offre-speciale.jpg" width="1060" height="1484" alt="" loading="lazy"></button>
+        <button class="float f2" type="button" data-full="assets/labella/nashi-argan.jpg" data-group="labella" data-title="Gamme Nashi Argan" aria-label="Agrandir : Gamme Nashi Argan"><img src="assets/labella/nashi-argan.jpg" width="1170" height="1504" alt="" loading="lazy"></button>
+        <button class="float f3" type="button" data-full="assets/labella/carte-double.jpg" data-group="labella" data-title="Carte à deux volets" aria-label="Agrandir : Carte à deux volets"><img src="assets/labella/carte-double.jpg" width="1600" height="800" alt="" loading="lazy"></button>
+        <button class="float f4" type="button" data-full="assets/labella/pack-ongle.jpg" data-group="labella" data-title="Pack Ongle" aria-label="Agrandir : Pack Ongle"><img src="assets/labella/pack-ongle.jpg" width="1024" height="1535" alt="" loading="lazy"></button>
+        <button class="float f5" type="button" data-full="assets/labella/massages.jpg" data-group="labella" data-title="Menu Massages" aria-label="Agrandir : Menu Massages"><img src="assets/labella/massages.jpg" width="1023" height="1537" alt="" loading="lazy"></button>
+        <div class="stage-card reveal">
+          <p class="eyebrow">Projet</p>
+          <h4>Communication visuelle <em>Labella Beauty</em></h4>
+          <p>Conception de différents supports de communication visuelle pour un centre de beauté, en respectant son identité graphique et son univers esthétique.</p>
+          <div class="tags"><span>Outil : Canva</span></div>
+          <a class="btn primary" href="#creations">Voir les créations <span>↓</span></a>
+        </div>
+      </div>
+      <div class="wrap" id="creations">
+        <!-- Pour ajouter une création : copier un bloc <figure class="work"> et changer l'image et les textes -->
+        <div class="cat">
+          <div class="cat-head reveal"><h4>Supports publicitaires</h4><p>Menus, flyers promotionnels et packs commerciaux.</p></div>
+          <div class="works three">
+            <figure class="work  reveal">
+              <button class="work-img" type="button" data-full="assets/labella/offre-speciale.jpg" data-group="labella" data-title="Offre spéciale" aria-label="Agrandir : Offre spéciale"><img src="assets/labella/offre-speciale.jpg" width="1060" height="1484" alt="Flyer « Offre spéciale » Labella Beauty : cinq prestations avec leurs tarifs" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+              <figcaption><small>Flyer promotionnel</small><h5>Offre spéciale</h5><p>Cinq prestations et leurs tarifs, chacune avec son icône au trait. Les prix ressortent en premier.</p></figcaption>
+            </figure>
+            <figure class="work  reveal">
+              <button class="work-img" type="button" data-full="assets/labella/massages.jpg" data-group="labella" data-title="Menu Massages" aria-label="Agrandir : Menu Massages"><img src="assets/labella/massages.jpg" width="1023" height="1537" alt="Menu Labella Beauty : tarifs des massages, soins du visage et soins capillaires" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+              <figcaption><small>Menu des prestations</small><h5>Menu Massages</h5><p>Tarifs des massages, soins du visage et soins capillaires, classés en trois blocs faciles à lire.</p></figcaption>
+            </figure>
+            <figure class="work  reveal">
+              <button class="work-img" type="button" data-full="assets/labella/pack-ongle.jpg" data-group="labella" data-title="Pack Ongle" aria-label="Agrandir : Pack Ongle"><img src="assets/labella/pack-ongle.jpg" width="1024" height="1535" alt="Flyer « Pack Ongle » Labella Beauty : gel, manucure et pédicure avec prix réduits" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+              <figcaption><small>Offre commerciale</small><h5>Pack Ongle</h5><p>Une offre avant / après sur les prix, dans une colonne à part. Lavande, or et vert profond.</p></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="cat">
+          <div class="cat-head reveal"><h4>Identité visuelle &amp; Branding</h4><p>La marque du salon, dans un format qui tient dans la main.</p></div>
+          <div class="works ">
+            <figure class="work wide reveal">
+              <button class="work-img" type="button" data-full="assets/labella/carte-double.jpg" data-group="labella" data-title="Carte à deux volets" aria-label="Agrandir : Carte à deux volets"><img src="assets/labella/carte-double.jpg" width="1600" height="800" alt="Carte Labella Beauty à deux volets : coordonnées à gauche, QR code Instagram à droite, fleurs roses sur les côtés" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+              <figcaption><small>Carte de visite</small><h5>Carte à deux volets</h5><p>Les coordonnées du salon sur un volet, le QR code Instagram sur l’autre, entre deux fleurs roses.</p></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="cat">
+          <div class="cat-head reveal"><h4>Communication digitale</h4><p>Visuel promotionnel pour les produits Nashi Argan.</p></div>
+          <div class="works ">
+            <figure class="work side reveal">
+              <button class="work-img" type="button" data-full="assets/labella/nashi-argan.jpg" data-group="labella" data-title="Gamme Nashi Argan" aria-label="Agrandir : Gamme Nashi Argan"><img src="assets/labella/nashi-argan.jpg" width="1170" height="1504" alt="Publicité de la gamme Nashi Argan pour Labella Beauty Centre" loading="lazy"><span class="zoom">⤢ Agrandir</span></button>
+              <figcaption><small>Publicité produit</small><h5>Gamme Nashi Argan</h5><p>Annonce de l’arrivée de la gamme au salon : les produits en situation, trois bénéfices et le lieu de vente.</p></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="missions">
+          <h4 class="reveal">Missions réalisées</h4>
+          <ul class="panels reveal" id="missions">
+            <li class="panel on"><button type="button" aria-expanded="true"><span class="p-img"><img src="assets/labella/massages.jpg" width="1023" height="1537" alt="" loading="lazy"></span><span class="p-txt">Création de supports publicitaires</span></button></li>
+            <li class="panel"><button type="button" aria-expanded="false"><span class="p-img"><img src="assets/labella/carte-double.jpg" width="1600" height="800" alt="" loading="lazy"></span><span class="p-txt">Conception de flyers et cartes de visite</span></button></li>
+            <li class="panel"><button type="button" aria-expanded="false"><span class="p-img"><img src="assets/labella/offre-speciale.jpg" width="1060" height="1484" alt="" loading="lazy"></span><span class="p-txt">Création de visuels promotionnels</span></button></li>
+            <li class="panel"><button type="button" aria-expanded="false"><span class="p-img"><img src="assets/labella/pack-ongle.jpg" width="1024" height="1535" alt="" loading="lazy"></span><span class="p-txt">Développement de l'identité visuelle</span></button></li>
+            <li class="panel"><button type="button" aria-expanded="false"><span class="p-img"><img src="assets/labella/nashi-argan.jpg" width="1170" height="1504" alt="" loading="lazy"></span><span class="p-txt">Conception de contenus destinés aux réseaux sociaux</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRAND TEXTE DÉFILANT -->
+    <div class="big" aria-hidden="true"><div class="track"><div><span>Design</span><i>✦</i><span>Développement</span><i>✦</i><span>Design</span><i>✦</i><span>Développement</span><i>✦</i></div><div><span>Design</span><i>✦</i><span>Développement</span><i>✦</i><span>Design</span><i>✦</i><span>Développement</span><i>✦</i></div></div></div>
+
+    <!-- CONTACT -->
+    <section class="band contact-band" id="contact">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="wrap contact-section reveal">
+        <div>
+          <p class="eyebrow">&lt; GetInTouch(); &gt;</p>
+          <h3>Un projet en tête ?<br><span class="grad">Parlons-en.</span></h3>
+          <p class="contact-sub">Je suis ouverte aux stages, collaborations et premières opportunités.</p>
+          <div class="contact-lines">
+            <a href="mailto:sarabarkambiri@gmail.com">✉ sarabarkambiri@gmail.com</a>
+            <a href="tel:+212619976683">☎ +212 61 997 6683</a>
+            <span>⌖ Marrakech, Maroc</span>
+          </div>
+        </div>
+        <div class="hello" id="hello">
+          <svg class="hello-ring" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="cercle" d="M200 200m-178 0a178 178 0 1 1 356 0a178 178 0 1 1 -356 0"/></defs><text><textPath href="#cercle" textLength="1105">Web Developer ✦ Graphic Designer ✦ Web Developer ✦ Graphic Designer ✦ </textPath></text></svg>
+          <div class="hello-pic"><img src="assets/avatar.jpg" width="900" height="937" alt="Avatar de Sara Barkambiri" loading="lazy"></div>
+          <span class="hello-bubble">Salam ! <i>👋</i></span>
+          <a class="btn primary contact-button" href="mailto:sarabarkambiri@gmail.com">✉ Envoyer un email <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <a class="brand" href="#home"><span>&lt;/</span> Sara<span class="violet">&gt;</span></a>
+    <p>© <span id="year"></span> Sara Barkambiri. Tous droits réservés.</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+  <button class="to-top" id="to-top" type="button" aria-label="Revenir en haut"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="ring" cx="24" cy="24" r="21" pathLength="1"/></svg><span>↑</span></button>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <dialog class="lightbox" id="lightbox" aria-label="Image agrandie">
+    <button class="lb-btn lb-close" type="button" aria-label="Fermer">✕</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Image précédente">←</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Image suivante">→</button>
+    <img alt=""><p class="lb-cap"></p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
